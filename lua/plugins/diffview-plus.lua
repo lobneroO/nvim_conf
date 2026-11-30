@@ -6,7 +6,10 @@ return {
 	"dlyongemallo/diffview-plus.nvim",
 
 	config = function()
-		require("diffview").setup()
+		require("diffview").setup({
+            -- clean up buffers after closing diffview
+            clean_up_buffers = true,
+        })
 
 		-- keys for opening and closing diff view
 		-- local df = require('diffview.config')
