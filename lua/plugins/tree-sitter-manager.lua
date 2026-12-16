@@ -11,7 +11,8 @@ return {
     config = function()
         require("tree-sitter-manager").setup({
             ensure_installed = {
-				"c", "cpp",
+                "bash",
+				"c", "cpp", "c_sharp",
 				"hlsl", "glsl", "wgsl",
 				"java",
 				"lua", "vim", --"help",
@@ -20,6 +21,7 @@ return {
 				"python",
 				"powershell",
 				"make", "cmake",
+                "dockerfile",
             }
         })
     end
